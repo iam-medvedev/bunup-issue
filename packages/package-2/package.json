@@ -1,0 +1,9 @@
+{
+  "name": "@bunup/package-2",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "elysia": "^1.4.26",
+    "@bunup/common": "workspace:*"
+  }
+}

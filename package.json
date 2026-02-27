@@ -1,0 +1,16 @@
+{
+  "name": "bunup-issues",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun bunup"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bunup": "^0.16.29",
+    "typescript": "^5.9.3"
+  }
+}
